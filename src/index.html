@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Любительская лига · Турнирная таблица</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+<header><div class="wrap"><strong><i>ЛЛ</i> Любительская лига</strong><span id="status">Нет подключения</span></div></header>
+<main class="wrap">
+<section class="hero">
+  <small>ФУТБОЛ &nbsp; / &nbsp; ОБЗОР ЛИГИ</small>
+  <h1>Турнирная таблица</h1>
+  <form id="server"><label>Адрес сервера<input id="address" required value="localhost:8000" spellcheck="false"></label><button>Подключиться</button></form>
+</section>
+<p id="notice" role="status">Запустите сервер лиги и укажите его адрес для загрузки таблицы.</p>
+<div id="board" hidden>
+<div class="grid">
+<div>
+<section><h2>Положение команд <span id="total"></span></h2>
+<div class="scroll"><table>
+<thead><tr><th>№</th><th>Команда</th><th>И</th><th>В</th><th>Н</th><th>П</th><th>Мячи</th><th>РМ</th><th>О</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p id="empty">Добавьте первую команду.</p>
+<footer>И — игры · В — победы · Н — ничьи · П — поражения<br>РМ — разница мячей · О — очки</footer>
+</section>
+<section><h2>История матчей</h2><div id="games"></div></section>
+</div>
+<aside>
+<section><h2>Новая команда</h2>
+<form id="team"><label>Название<input id="club" required maxlength="60" placeholder="Например, Сокол"></label><button>Добавить команду</button></form></section>
+<section><h2>Результат матча</h2>
+<p id="hint">Для матча нужны две команды.</p>
+<form id="match">
+<div class="pair"><label>Хозяева<select id="home"></select></label><label>Голы<input id="left" required type="number" min="0" max="999" value="0"></label></div>
+<div class="pair"><label>Гости<select id="away"></select></label><label>Голы<input id="right" required type="number" min="0" max="999" value="0"></label></div>
+<button>Сохранить результат</button></form></section>
+</aside></div></div></main>
+</html>

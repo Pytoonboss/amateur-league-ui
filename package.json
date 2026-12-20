@@ -1,0 +1,12 @@
+{
+  "name": "amateur-league-ui",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test league.test.js",
+    "check": "node --check src/app.js && node --check src/league.js && node --check build.js && node --check serve.js",
+    "start": "node serve.js"
+  }
+}

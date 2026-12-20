@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f1f4f7;color:#16293b;font:16px/1.45 system-ui,sans-serif}
+.wrap{width:min(1140px,94%);margin:auto}
+header{background:white;border-bottom:1px solid #dde3ea}
+header .wrap,strong,.game,#server,.pair{display:flex;align-items:center;gap:12px}
+header .wrap{justify-content:space-between;padding:18px 0}
+i{background:#b8f45a;padding:7px 10px;border-radius:10px;letter-spacing:-1px}
+#status,footer,p{font-size:14px;color:#526477}
+section{padding:24px;background:white;border:1px solid #dfe6ec;border-radius:18px;margin-bottom:18px}
+.hero{margin:26px 0 0;color:white;background:linear-gradient(110deg,#10263a 55%,transparent),repeating-radial-gradient(circle at 96% 50%,#194855 0 58px,#39716e 59px 60px);padding:34px}
+small{color:#b8f45a;letter-spacing:2px;font-weight:700}
+h1{font-size:clamp(28px,5vw,50px);letter-spacing:-.04em;margin:6px 0 24px;line-height:1.1}
+h2{font-size:21px;letter-spacing:-.03em;margin:0 0 20px}
+#total{color:#557487;margin-left:8px}
+#server{align-items:end;max-width:530px}
+label{display:block;flex:1;min-width:0;font-size:14px;font-weight:600}
+input,select,button{font:inherit;border-radius:9px;padding:0 12px;height:44px;border:1px solid #cad5df}
+input,select{width:100%;margin-top:6px;background:white;color:#10263a;font-size:16px}
+button{font-weight:700;background:#b8f45a;color:#132e29;border:none;cursor:pointer}
+button:hover{filter:brightness(.92)}
+aside button{margin-top:16px;width:100%}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px}
+.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:13px 8px;text-align:center;border-bottom:1px solid #e5eaee;white-space:nowrap}
+th{background:#f2f6f8;color:#526477}
+td:nth-child(2),th:nth-child(2){text-align:left;font-weight:bold}
+td:last-child{font-weight:800;background:#effcd9}
+footer,.pair+.pair{margin-top:14px}
+.pair label+label{flex:0 0 84px}
+.game{padding:10px 0;border-top:1px solid #e5eaee;font-size:14px}
+.game span{flex:1;overflow-wrap:anywhere}
+.game span:first-child{text-align:right}
+.game b{background:#12293e;color:white;padding:5px 9px;border-radius:6px}
+.game button,.error{color:#ac302a;background:#ffefef;padding:8px;border-radius:8px}
+@media(max-width:860px){.grid{grid-template-columns:100%}section,.hero{padding:16px}.game{gap:6px}#server{display:grid}#status{font-size:12px}strong{font-size:14px}}
